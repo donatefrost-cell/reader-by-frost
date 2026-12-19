@@ -4,9 +4,11 @@
 
 ## Скачать
 
-[**Скачать Reader by frost 0.17.0 (APK)**](https://github.com/donatefrost-cell/reader-by-frost/releases/download/v0.17.0/Reader-0.17.0-debug.apk)
+[**Скачать Reader by frost 0.18.0 (APK для большинства телефонов, 20 МБ)**](https://github.com/donatefrost-cell/reader-by-frost/releases/download/v0.18.0/Reader-0.18.0-arm64-v8a.apk)
 
-[Страница релиза и список изменений](https://github.com/donatefrost-cell/reader-by-frost/releases/tag/v0.17.0)
+Если телефон старый или вы не уверены в типе процессора, скачайте [универсальный APK](https://github.com/donatefrost-cell/reader-by-frost/releases/download/v0.18.0/Reader-0.18.0-universal.apk).
+
+[Страница релиза и список изменений](https://github.com/donatefrost-cell/reader-by-frost/releases/tag/v0.18.0)
 
 > Это предварительная сборка для тестирования, подписанная Android debug-ключом. При установке поверх версии с другой подписью Android может потребовать удалить прежнюю версию.
 
